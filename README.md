@@ -2,6 +2,13 @@
 
 Sistema inteligente para monitoramento contínuo e diagnóstico fitossanitário em lavouras de milho. A solução integra modelos de visão computacional profunda com técnicas de explicabilidade visual, mineração de processos (*Process Mining*) para observabilidade do ciclo de vida dos dados, conteinerização resiliente e esteira automatizada de DevSecOps.
 
+Vídeos sobre o projeto:
+- Demonstração do projeto: https://youtu.be/p1-sLfexuZQ
+- Vídeo Pitch: https://www.youtube.com/watch?v=qSNpb05tCnw
+
+<img width="956" height="435" alt="evidencia_execucao_2" src="https://github.com/user-attachments/assets/af3b0dd5-9ee2-439b-b681-3507ad2fb7f9" />
+<img width="766" height="433" alt="evidencia_execucao_3" src="https://github.com/user-attachments/assets/dc610d01-1438-4257-9df4-9c384acc8a76" />
+
 ---
 
 ## 📌 Visão Geral do Projeto
@@ -134,6 +141,9 @@ http://localhost:8501
 
 ### 2. Teste da Mineração de Processos (Process Mining)
 
+<img width="803" height="423" alt="mineracao_processos" src="https://github.com/user-attachments/assets/033835fb-5d0f-4cfe-b291-dca245f35062" />
+<img width="806" height="390" alt="event_log" src="https://github.com/user-attachments/assets/0baf6fab-b53a-4546-94a2-c3d737ce7a11" />
+
 1. Com a simulação ativa por alguns ciclos, clique na aba **🔍 Mineração de Processos**.
 2. Avalie as métricas operacionais consolidadas:
 * **Casos Processados:** Volume de amostras auditadas.
@@ -143,7 +153,11 @@ http://localhost:8501
 
 3. Clique em **📥 Baixar Event Log Estruturado (CSV)** para obter a base pronta para ferramentas de processo (Celonis, Disco, ProM, pm4py).
 
+<img width="1901" height="867" alt="logs_sistema" src="https://github.com/user-attachments/assets/e025e859-e7d8-4064-b68b-67ba584c3c44" />
+
 ### 3. Teste da Galeria de Explicabilidade
+
+<img width="766" height="433" alt="evidencia_execucao_3" src="https://github.com/user-attachments/assets/d686fc65-0cc2-46a8-95c0-13a5ac1b4670" />
 
 1. Acesse a aba **Galeria Visual (Grad-CAM++)**.
 2. Filtre por diagnóstico e fazenda para inspecionar os mapas de atenção gerados pelo modelo sobre as folhas infectadas.
